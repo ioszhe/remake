@@ -1,0 +1,6 @@
+{
+  "name": "影刻工坊 — W3.0 视频复刻台",
+  "description": "基于 W3.0 Video Prime 接口的多任务视频复刻工作台，支持多图与参考视频地址输入、自动轮询与对比预览。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
